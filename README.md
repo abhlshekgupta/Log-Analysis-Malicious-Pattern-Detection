@@ -4,13 +4,12 @@
 This project is a browser-based log analysis tool designed to detect malicious activity and security incidents in system logs using unsupervised machine learning (ML) and TF-IDF-based feature extraction. It runs completely client-side with no backend, ensuring data privacy and offline capability.
 
 ---
+<img width="1905" height="823" alt="Screenshot 2026-07-16 190237" src="https://github.com/user-attachments/assets/4dfe4829-677d-4933-9f99-c0add264771d" />
+<img width="1912" height="824" alt="Screenshot 2026-07-16 190440" src="https://github.com/user-attachments/assets/116e25f5-45bc-4590-b81c-ac18e06b8a4c" />
+<img width="1890" height="831" alt="Screenshot 2026-07-16 190430" src="https://github.com/user-attachments/assets/7b1fad27-74cc-4c73-8999-e601bbfe61c1" />
+<img width="1907" height="826" alt="Screenshot 2026-07-16 190301" src="https://github.com/user-attachments/assets/705629c0-f410-43fe-94c8-73f9044a70da" />
 
-<img width="1910" height="886" alt="Screenshot 2025-10-28 183256" src="https://github.com/user-attachments/assets/f862ce91-b2d7-434d-92a0-49c169e67462" />
-<img width="1895" height="903" alt="Screenshot 2025-10-28 183431" src="https://github.com/user-attachments/assets/8c1a2db7-7109-4415-8bf7-37dcbda1cce6" />
-<img width="1894" height="890" alt="Screenshot 2025-10-28 183605" src="https://github.com/user-attachments/assets/7c74779e-edac-4552-9262-923a069d635f" />
-<img width="1919" height="881" alt="Screenshot 2025-10-28 183629" src="https://github.com/user-attachments/assets/7fb67f2e-3a76-4724-af6c-99bcfb185b66" />
-<img width="1911" height="885" alt="Screenshot 2025-10-28 183642" src="https://github.com/user-attachments/assets/d971611f-3b52-4f33-a573-676cfeba9f91" />
-<img width="1910" height="891" alt="Screenshot 2025-10-28 183653" src="https://github.com/user-attachments/assets/448184cc-6fe0-4aeb-ab20-e01d922a0481" />
+
 
 ---
 
